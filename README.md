@@ -14,3 +14,8 @@ A surah object has: `id`, `for` (audiences), `a` (accent colour), `en`, `sub`, `
 
 ## Before you share it
 The Arabic text, ayah numbers and mushaf page numbers were written without a Quran database to copy from. Check every card against a printed mushaf. The lessons are personal reflections, not tafsir, a fatwa or financial advice.
+
+
+## Artwork
+
+Each surah's opening screen shows a pencil-style drawing from `art.js` (toolkit), `art1.js` and `art2.js` (scenes, one `ART.<id>` per surah). A new surah needs a matching `ART.<id>` scene, otherwise it opens without a drawing. Upload these files along with `index.html`, `app.js` and `style.css`.
